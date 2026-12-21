@@ -33,6 +33,12 @@
       ]
     },
     {
+      "owner": "SasanLabs",
+      "projects": [
+        "vulnerableapp"
+      ]
+    },
+    {
       "owner": "SecuritySilverbacks",
       "projects": [
         "core-business-application-security"
@@ -263,6 +269,12 @@
       ]
     },
     {
+      "repo": "quinnturner/owasp-js",
+      "projects": [
+        "owasp-js"
+      ]
+    },
+    {
       "repo": "radicallyopensecurity/pentext",
       "projects": [
         "pentext"
@@ -296,13 +308,6 @@
       "repo": "SamuraiWTF/samuraiwtf",
       "projects": [
         "samuraiwtf"
-      ]
-    },
-    {
-      "repo": "SasanLabs/VulnerableApp",
-      "projects": [
-        "vulnerableapp",
-        "vulnerableapp-facade"
       ]
     },
     {
